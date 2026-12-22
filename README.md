@@ -31,7 +31,6 @@ AI agents are getting app stores. Hermes, n8n, OpenClaw and others now have plug
 
 **Developer tools**
 
-- An **MCP server** that gives Claude Code, Cursor or any MCP client tools to deploy, monitor and stop Nosana workloads
 - A **VS Code extension** that shows your running deployments, streams their logs and lets you stop them from the sidebar
 - A **GitHub Action** that runs a GPU step in CI (model evals, GPU tests, benchmarks) on Nosana and reports the job ID
 - A **Raycast extension** to launch a template, copy its endpoint and check your credit balance in a few keystrokes
@@ -82,6 +81,18 @@ Submission link: **TBD**
 3. **Learn the building blocks.** [`docs/nosana-building-blocks.md`](./docs/nosana-building-blocks.md) covers the few Nosana calls almost every integration needs: deploy, wait until it's online, call the endpoint, stop.
 4. **Run the example.** [`examples/deploy-llm`](./examples/deploy-llm) deploys an LLM on Nosana, waits until it is ready and sends it a chat request through its OpenAI-compatible API. Start from it or read it for reference.
 5. **Pick your platform** and wrap those calls in its plugin format. See [`docs/platforms.md`](./docs/platforms.md) for pointers.
+
+### Build with the Nosana MCP server
+
+Nosana runs an MCP server at `https://api.nosana.com/mcp`. Connect it to your coding agent (Claude Code, Cursor, Codex, or any MCP client) and the agent can search the Nosana docs, browse GPU markets and templates, create and stop deployments, read job logs and check your credits for you while you build. Sign in with your Nosana account when the client asks.
+
+In Claude Code:
+
+```bash
+claude mcp add --transport http nosana https://api.nosana.com/mcp
+```
+
+For other clients, see [learn.nosana.com/mcp/intro](https://learn.nosana.com/mcp/intro).
 
 New to Nosana? Start at [learn.nosana.com](https://learn.nosana.com).
 
