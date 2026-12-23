@@ -1,6 +1,6 @@
 # Plug Nosana In: the Nosana Builders' Challenge
 
-!()[./assets/banner.png]
+![](./assets/banner.png)
 
 Build a Nosana plugin or integration for the AI agent or automation tool you already use (Hermes, n8n, OpenClaw, Mastra, or any other) and give it access to decentralized GPU compute. Ship something people can install, and win.
 
